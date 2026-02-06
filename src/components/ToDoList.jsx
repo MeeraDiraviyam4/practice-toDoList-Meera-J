@@ -1,5 +1,5 @@
 function ToDoList() {
-  const tasks = ["Learn React", "Build a project", "Read documentation"];
+  const tasks = ["Learn React", "Build a Project", "Read Documentation"];
   
   return (
     <ul className="todo-list">
